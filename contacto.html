@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Contacto de Juan David Díaz Bustos — Desarrollador Fullstack Java y Automatización de Procesos.">
+  <title>Contacto — Juan David Díaz Bustos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body id="inicio">
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Inicio — Juan David Díaz Bustos">
+        <span class="brand-initials">JD</span>
+        <span class="brand-name">Juan David Díaz</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu"
+        aria-label="Abrir menú de navegación">
+        <span class="nav-toggle-line"></span>
+        <span class="nav-toggle-line"></span>
+      </button>
+
+      <nav class="site-nav" id="nav-menu" aria-label="Navegación principal">
+        <ul>
+          <li><a href="index.html#perfil">Perfil</a></li>
+          <li><a href="index.html#experiencia">Experiencia</a></li>
+          <li><a href="index.html#proyectos">Proyectos</a></li>
+          <li><a href="index.html#habilidades">Habilidades</a></li>
+          <li><a href="index.html#formacion">Formación</a></li>
+          <li><a href="contacto.html" class="nav-cta is-active" aria-current="page">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="section page-intro">
+      <div class="container">
+        <p class="eyebrow">Contacto directo</p>
+        <h1 class="hero-title">Hablemos</h1>
+        <p class="hero-lead">
+          Disponible para oportunidades en desarrollo Fullstack Java, automatización de procesos y proyectos de
+          transformación tecnológica. Puedes escribirme mediante el formulario o a través de cualquiera de mis canales
+          directos.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section-bordered">
+      <div class="container">
+        <div class="section-grid">
+          <div class="section-heading">
+            <span class="section-index">01</span>
+            <h2>Envíame un mensaje</h2>
+          </div>
+
+          <div class="section-body reveal">
+            <form class="contact-form" id="contact-form" novalidate>
+              <!-- Campo oculto antispam -->
+              <input type="text" name="_honey" class="hp-field" tabindex="-1" autocomplete="off">
+
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="nombre">Nombre</label>
+                  <input type="text" id="nombre" name="nombre" class="form-input" placeholder="Tu nombre completo"
+                    required>
+                </div>
+
+                <div class="form-group">
+                  <label for="contacto-medio">Contacto</label>
+                  <input type="text" id="contacto-medio" name="contacto" class="form-input"
+                    placeholder="Correo electrónico o teléfono" required>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="asunto">Asunto</label>
+                <input type="text" id="asunto" name="asunto" class="form-input"
+                  placeholder="Ej. Oportunidad laboral, proyecto web o consulta" required>
+              </div>
+
+              <div class="form-group">
+                <label for="descripcion">Descripción</label>
+                <textarea id="descripcion" name="descripcion" class="form-textarea" rows="5"
+                  placeholder="Cuéntame brevemente en qué te puedo ayudar..." required></textarea>
+              </div>
+
+              <p class="form-draft-note" id="draft-note" aria-live="polite"></p>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary" id="submit-btn">
+                  Enviar mensaje
+                </button>
+                <button type="button" class="btn btn-secondary" id="clear-form-btn">
+                  Limpiar borrador
+                </button>
+              </div>
+
+              <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-bordered">
+      <div class="container">
+        <div class="section-grid">
+          <div class="section-heading">
+            <span class="section-index">02</span>
+            <h2>Canales directos</h2>
+          </div>
+
+          <div class="section-body reveal">
+            <div class="contact-cards contact-cards-top">
+              <div class="contact-item">
+                <span class="contact-label">Correo electrónico</span>
+                <div class="contact-value-row">
+                  <a href="mailto:juand_w@hotmail.com" class="contact-link">juand_w@hotmail.com</a>
+                  <button type="button" class="copy-btn" id="copy-email" data-email="juand_w@hotmail.com">
+                    Copiar
+                  </button>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-label">Teléfono</span>
+                <a href="tel:+573207767071" class="contact-link">+57 320 776 7071</a>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-label">LinkedIn</span>
+                <a href="https://www.linkedin.com/in/juan-ddiaz-bustos" target="_blank" rel="noopener noreferrer"
+                  class="contact-link">
+                  linkedin.com/in/juan-ddiaz-bustos ↗
+                </a>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-label">GitHub</span>
+                <a href="https://github.com/JBoncho" target="_blank" rel="noopener noreferrer" class="contact-link">
+                  github.com/JBoncho ↗
+                </a>
+              </div>
+
+              <div class="contact-item contact-item-full">
+                <span class="contact-label">Ubicación</span>
+                <span class="contact-text">Risaralda, Colombia (abierto a cambio de residencia)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="current-year">2026</span> Juan David Díaz Bustos.</p>
+      <a href="#inicio" class="back-to-top">Ir al inicio ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
